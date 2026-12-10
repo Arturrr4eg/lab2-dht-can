@@ -1,0 +1,19 @@
+[CAN       stable    ] succ=100.00% hops= 5.09 lat= 434.8ms msgs=     6.1 state= 9.81 wall=10s
+[CAN       churn_mass] succ= 98.34% hops= 4.95 lat= 461.4ms msgs=     6.0 state=10.34 wall=14s
+[CAN       churn_mass s101] succ= 98.14% hops= 4.97 lat= 467.2ms msgs=     6.0 state=10.50 wall=14s
+[CAN       churn     ] succ= 98.34% hops= 4.91 lat= 458.0ms msgs=     6.0 state=10.44 wall=14s
+[CAN       churn_mass s202] succ= 98.19% hops= 4.91 lat= 460.9ms msgs=     6.0 state=10.53 wall=13s
+[CAN       churn_mass s303] succ= 98.29% hops= 4.93 lat= 466.3ms msgs=     6.0 state=10.48 wall=13s
+[CAN       churn_mass s404] succ= 98.33% hops= 4.93 lat= 456.4ms msgs=     6.0 state=10.31 wall=13s
+[CAN       stable     d2] succ=100.00% hops=13.66 lat=1059.4ms msgs=    14.7 state= 4.58 wall=8s
+[CAN       stable     d3] succ=100.00% hops= 6.51 lat= 535.1ms msgs=     7.5 state= 7.21 wall=8s
+[CAN       stable     d5] succ=100.00% hops= 4.49 lat= 395.8ms msgs=     5.5 state=12.30 wall=11s
+[CAN       stable     d6] succ=100.00% hops= 4.45 lat= 392.1ms msgs=     5.4 state=13.33 wall=13s
+[CAN       stable     d8] succ=100.00% hops= 4.45 lat= 390.7ms msgs=     5.4 state=13.48 wall=14s
+[Ping-pong stable    ] succ= 99.99% hops= 4.69 lat= 467.5ms msgs=  5220.1 state= 5.99 wall=121s
+[Ping-pong churn_mass] succ= 98.28% hops= 4.90 lat= 512.9ms msgs=  4340.3 state= 5.41 wall=123s
+[Ping-pong churn     ] succ= 98.31% hops= 4.89 lat= 516.4ms msgs=  4391.3 state= 5.48 wall=123s
+[Ping-pong churn_mass s101] succ= 98.41% hops= 4.88 lat= 521.3ms msgs=  4381.8 state= 5.41 wall=123s
+[Ping-pong churn_mass s202] succ= 98.31% hops= 4.89 lat= 514.2ms msgs=  4252.4 state= 5.42 wall=119s
+[Ping-pong churn_mass s303] succ= 98.31% hops= 4.82 lat= 516.0ms msgs=  4390.0 state= 5.45 wall=119s
+[Ping-pong churn_mass s404] succ= 98.15% hops= 4.87 lat= 509.7ms msgs=  4308.0 state= 5.42 wall=114s

@@ -1,0 +1,33 @@
+{
+  "algo": "CAN",
+  "algo_key": "can",
+  "scenario": "stable",
+  "seed": 37,
+  "cfg": {
+    "n_nodes": 1100,
+    "n_queries": 19200,
+    "mass_fail_frac": 0.04,
+    "can_dims": 3,
+    "n_keys": 10000,
+    "t_warmup": 60.0,
+    "t_measure": 1200.0,
+    "mass_fail_at": 600.0,
+    "mean_lifetime": 450.0,
+    "hb_period": 5.0,
+    "hb_misses": 2,
+    "rpc_timeout": 0.5,
+    "lookup_timeout": 5.0,
+    "max_hops": 128,
+    "lat_base": 0.01,
+    "lat_scale": 0.12,
+    "pp_connect": 3,
+    "pp_min_degree": 5,
+    "pp_ttl": 7,
+    "tick": 1.0
+  },
+  "mass_t": null,
+  "mass_victims": 0,
+  "mass_repair_done": null,
+  "n_nodes_total": 1100,
+  "wall_s": 8.48548698425293
+}
